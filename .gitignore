@@ -1,0 +1,15 @@
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/vendor/
+**/dist/
+**/build/
+.DS_Store
+Thumbs.db
+
+SourceCode/campuscoin.zip
+
+Database/campuscoin.sql
+
+SourceCode/campuscoin/campuscoin/backend/backend/campuscoin-test.csv

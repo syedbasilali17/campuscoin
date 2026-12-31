@@ -1,0 +1,3022 @@
+
+.campus-loader-screen {
+  position: fixed;
+  inset: 0;
+
+  z-index: 999999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      circle at 50% 43%,
+      rgba(107, 143, 114, 0.13),
+      transparent 27%
+    ),
+    radial-gradient(
+      circle at 78% 18%,
+      rgba(201, 169, 106, 0.07),
+      transparent 24%
+    ),
+    radial-gradient(
+      circle at 17% 80%,
+      rgba(107, 143, 114, 0.06),
+      transparent 25%
+    ),
+    #f7f3e9;
+
+  animation:
+    campusScreenEnter 0.35s ease both;
+}
+
+.campus-loader-background {
+  position: absolute;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+}
+
+
+
+.campus-loader-grid {
+  position: absolute;
+
+  inset: -100px;
+
+  opacity: 0.24;
+
+  background-image:
+    linear-gradient(
+      rgba(11, 46, 35, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(11, 46, 35, 0.045) 1px,
+      transparent 1px
+    );
+
+  background-size:
+    52px 52px;
+
+  mask-image:
+    radial-gradient(
+      circle at center,
+      black 0%,
+      transparent 68%
+    );
+
+  -webkit-mask-image:
+    radial-gradient(
+      circle at center,
+      black 0%,
+      transparent 68%
+    );
+
+  animation:
+    campusGridMove
+    14s linear infinite;
+}
+
+
+.campus-bg-orb {
+  position: absolute;
+
+  border-radius: 50%;
+
+  filter: blur(2px);
+}
+
+
+.campus-bg-orb-one {
+  width: 430px;
+  height: 430px;
+
+  top: -260px;
+  right: -190px;
+
+  border:
+    1px solid
+    rgba(11, 46, 35, 0.06);
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(107, 143, 114, 0.08),
+      transparent 67%
+    );
+
+  animation:
+    backgroundOrbOne
+    9s ease-in-out infinite alternate;
+}
+
+
+.campus-bg-orb-two {
+  width: 360px;
+  height: 360px;
+
+  bottom: -230px;
+  left: -180px;
+
+  border:
+    1px solid
+    rgba(201, 169, 106, 0.09);
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(201, 169, 106, 0.06),
+      transparent 67%
+    );
+
+  animation:
+    backgroundOrbTwo
+    10s ease-in-out infinite alternate;
+}
+
+
+
+.campus-bg-line {
+  position: absolute;
+
+  width: 170px;
+  height: 1px;
+
+  opacity: 0.25;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #6b8f72,
+      transparent
+    );
+}
+
+
+.campus-bg-line-one {
+  top: 25%;
+  left: 10%;
+
+  transform: rotate(-18deg);
+}
+
+
+.campus-bg-line-two {
+  bottom: 22%;
+  right: 8%;
+
+  transform: rotate(20deg);
+}
+
+
+
+.campus-loader-content {
+  position: relative;
+
+  z-index: 10;
+
+  width:
+    min(
+      420px,
+      calc(100% - 36px)
+    );
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  animation:
+    loaderContentEnter
+    0.7s
+    cubic-bezier(0.16, 1, 0.3, 1)
+    both;
+}
+
+
+.campus-finance-scene {
+  position: relative;
+
+  width: 210px;
+  height: 175px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  perspective: 900px;
+}
+
+
+
+.campus-orbit {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+.campus-orbit-outer {
+  width: 190px;
+  height: 102px;
+
+  border:
+    1px solid
+    rgba(11, 46, 35, 0.13);
+
+  transform:
+    translate(-50%, -50%)
+    rotate(-8deg);
+
+  animation:
+    orbitBreath
+    3s ease-in-out infinite;
+}
+
+.campus-orbit-middle {
+  width: 157px;
+  height: 126px;
+
+  border:
+    1px dashed
+    rgba(107, 143, 114, 0.2);
+
+  transform:
+    translate(-50%, -50%)
+    rotate(27deg);
+
+  animation:
+    orbitBreathTwo
+    3.6s ease-in-out infinite;
+}
+
+
+
+.campus-orbit-inner {
+  width: 110px;
+  height: 110px;
+
+  border:
+    1px solid
+    rgba(201, 169, 106, 0.15);
+
+  transform:
+    translate(-50%, -50%);
+}
+
+
+.orbit-light {
+  position: absolute;
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background:
+    #c9a96a;
+
+  box-shadow:
+    0 0 12px
+    rgba(201, 169, 106, 0.55);
+}
+
+
+.orbit-light-one {
+  top: -3px;
+  left: 50%;
+
+  animation:
+    orbitLightPulse
+    1.7s ease-in-out infinite;
+}
+
+
+.orbit-light-two {
+  right: 5px;
+  top: 26px;
+
+  background:
+    #6b8f72;
+
+  box-shadow:
+    0 0 12px
+    rgba(107, 143, 114, 0.5);
+
+  animation:
+    orbitLightPulse
+    1.7s ease-in-out
+    0.5s infinite;
+}
+
+
+.finance-orbit-item {
+  position: absolute;
+
+  z-index: 8;
+}
+
+
+.finance-money {
+  top: 21px;
+  right: 19px;
+
+  animation:
+    financeFloatOne
+    3s ease-in-out infinite;
+}
+
+
+.finance-chart {
+  bottom: 18px;
+  right: 30px;
+
+  animation:
+    financeFloatTwo
+    3.4s ease-in-out infinite;
+}
+
+
+.finance-wallet {
+  bottom: 31px;
+  left: 18px;
+
+  animation:
+    financeFloatThree
+    3.2s ease-in-out infinite;
+}
+
+
+
+.finance-mini-card {
+  width: 31px;
+  height: 31px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  border:
+    1px solid
+    rgba(11, 46, 35, 0.1);
+
+  background:
+    rgba(247, 243, 233, 0.82);
+
+  backdrop-filter:
+    blur(10px);
+
+  -webkit-backdrop-filter:
+    blur(10px);
+
+  box-shadow:
+    0 8px 20px
+    rgba(11, 46, 35, 0.09);
+}
+
+
+.finance-mini-card > span {
+  color:
+    #0b2e23;
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+
+.chart-card {
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: center;
+
+  gap: 2px;
+
+  padding-bottom: 7px;
+}
+
+
+.chart-bar {
+  display: block;
+
+  width: 3px;
+
+  border-radius:
+    2px 2px 0 0;
+
+  background:
+    #6b8f72;
+}
+
+
+.bar-one {
+  height: 6px;
+
+  animation:
+    chartBarOne
+    1.4s ease-in-out infinite;
+}
+
+
+.bar-two {
+  height: 11px;
+
+  animation:
+    chartBarTwo
+    1.4s ease-in-out
+    0.15s infinite;
+}
+
+
+.bar-three {
+  height: 16px;
+
+  background:
+    #c9a96a;
+
+  animation:
+    chartBarThree
+    1.4s ease-in-out
+    0.3s infinite;
+}
+
+
+.wallet-card {
+  position: relative;
+}
+
+
+.wallet-line {
+  position: absolute;
+
+  width: 16px;
+  height: 11px;
+
+  border:
+    1.5px solid
+    #0b2e23;
+
+  border-radius: 3px;
+}
+
+
+.wallet-dot {
+  position: absolute;
+
+  width: 3px;
+  height: 3px;
+
+  margin-left: 8px;
+
+  border-radius: 50%;
+
+  background:
+    #c9a96a;
+}
+
+
+.campus-loader-coin-scene {
+  position: relative;
+
+  z-index: 20;
+
+  width: 78px;
+  height: 78px;
+
+  perspective:
+    750px;
+}
+
+
+.campus-loader-coin-3d {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+
+  transform-style:
+    preserve-3d;
+
+  will-change:
+    transform;
+
+  animation:
+    campusPremiumCoin
+    3.2s
+    cubic-bezier(
+      0.45,
+      0,
+      0.55,
+      1
+    )
+    infinite;
+
+  filter:
+    drop-shadow(
+      0 16px 13px
+      rgba(11, 46, 35, 0.22)
+    );
+}
+
+
+
+.coin-face {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  border-radius: 50%;
+
+  backface-visibility:
+    hidden;
+
+  -webkit-backface-visibility:
+    hidden;
+
+  border:
+    2px solid
+    #c9a96a;
+
+  background:
+    radial-gradient(
+      circle at 29% 23%,
+      #5b8a73 0%,
+      #35684f 17%,
+      #174b39 40%,
+      #0b2e23 74%,
+      #061c15 100%
+    );
+
+  box-shadow:
+    inset 0 0 0 5px
+      rgba(201, 169, 106, 0.11),
+
+    inset -10px -11px 17px
+      rgba(0, 0, 0, 0.26),
+
+    inset 8px 8px 15px
+      rgba(255, 255, 255, 0.1);
+}
+
+
+.coin-face::after {
+  content: "";
+
+  position: absolute;
+
+  width: 33px;
+  height: 14px;
+
+  top: 9px;
+  left: 11px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(255, 255, 255, 0.13);
+
+  filter:
+    blur(5px);
+
+  transform:
+    rotate(-28deg);
+}
+
+
+.coin-front {
+  transform:
+    translateZ(4px);
+}
+
+
+.coin-back {
+  transform:
+    rotateY(180deg)
+    translateZ(4px);
+}
+
+
+.coin-inner-ring {
+  position: absolute;
+
+  inset: 7px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border:
+    1px solid
+    rgba(247, 243, 233, 0.23);
+
+  box-shadow:
+    inset 0 0 9px
+    rgba(255, 255, 255, 0.03);
+}
+
+
+.coin-main-letter {
+  position: relative;
+
+  z-index: 3;
+
+  color:
+    #f7f3e9;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 29px;
+  font-weight: 700;
+
+  line-height: 0.9;
+
+  text-shadow:
+    0 2px 5px
+    rgba(0, 0, 0, 0.28);
+}
+
+.coin-inner-ring small {
+  position: relative;
+
+  z-index: 3;
+
+  margin-top: 6px;
+
+  color:
+    rgba(247, 243, 233, 0.67);
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 5px;
+  font-weight: 800;
+
+  letter-spacing: 1.25px;
+}
+
+
+.coin-edge {
+  position: absolute;
+
+  top: 4px;
+  left: 50%;
+
+  width: 9px;
+  height: 70px;
+
+  border-radius: 5px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #695126 0%,
+      #a98849 20%,
+      #ddc17e 48%,
+      #a68746 76%,
+      #685026 100%
+    );
+
+  box-shadow:
+    inset 1px 0
+    rgba(255, 255, 255, 0.22),
+
+    inset -1px 0
+    rgba(0, 0, 0, 0.22);
+
+  transform:
+    translateX(-50%)
+    rotateY(90deg);
+}
+
+.coin-ground-shadow {
+  position: absolute;
+
+  left: 50%;
+  bottom: -14px;
+
+  width: 58px;
+  height: 11px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(11, 46, 35, 0.14);
+
+  filter:
+    blur(6px);
+
+  transform:
+    translateX(-50%);
+
+  animation:
+    coinShadowPulse
+    3.2s ease-in-out infinite;
+}iik
+
+.campus-loader-brand {
+  position: relative;
+
+  z-index: 10;
+}
+
+
+.campus-loader-brand h1 {
+  margin: 0;
+
+  color:
+    #0b2e23;
+
+  font-family:
+    "Manrope",
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  font-size: 27px;
+  font-weight: 800;
+
+  line-height: 1;
+
+  letter-spacing:
+    4.5px;
+}
+
+
+.campus-loader-brand h1 span {
+  color:
+    #6b8f72;
+}
+
+
+.campus-loader-tagline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  margin-top: 12px;
+}
+
+
+.campus-loader-tagline p {
+  margin: 0;
+
+  color:
+    #718078;
+
+  font-family:
+    "Manrope",
+    Arial,
+    sans-serif;
+
+  font-size: 10.5px;
+  font-weight: 500;
+
+  letter-spacing:
+    0.35px;
+
+  white-space: nowrap;
+}
+
+
+.tagline-line {
+  width: 18px;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(107, 143, 114, 0.55)
+    );
+}
+
+
+.tagline-line:last-child {
+  transform:
+    rotate(180deg);
+}
+
+
+.campus-loader-progress {
+  position: relative;
+
+  width: 220px;
+  height: 3px;
+
+  margin-top: 24px;
+
+  overflow: hidden;
+
+  border-radius: 100px;
+
+  background:
+    rgba(11, 46, 35, 0.08);
+}
+
+
+.campus-loader-progress-fill {
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+
+  left: -48%;
+
+  width: 48%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #6b8f72 25%,
+      #0b2e23 55%,
+      #c9a96a 80%,
+      transparent
+    );
+
+  animation:
+    campusProgress
+    1.5s ease-in-out infinite;
+}
+
+
+.campus-loader-progress-glow {
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: inherit;
+
+  box-shadow:
+    0 0 12px
+    rgba(107, 143, 114, 0.12);
+}
+
+
+.campus-loader-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  margin-top: 13px;
+
+  color:
+    rgba(11, 46, 35, 0.44);
+
+  font-family:
+    "Manrope",
+    Arial,
+    sans-serif;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  letter-spacing:
+    2px;
+}
+
+
+.status-dot {
+  width: 4px;
+  height: 4px;
+
+  border-radius: 50%;
+
+  background:
+    #6b8f72;
+
+  box-shadow:
+    0 0 6px
+    rgba(107, 143, 114, 0.45);
+
+  animation:
+    statusPulse
+    1.5s ease-in-out infinite;
+}
+
+
+
+[data-theme="dark"]
+.campus-loader-screen {
+  background:
+    radial-gradient(
+      circle at 50% 43%,
+      rgba(107, 143, 114, 0.12),
+      transparent 29%
+    ),
+    radial-gradient(
+      circle at 78% 18%,
+      rgba(201, 169, 106, 0.045),
+      transparent 23%
+    ),
+    linear-gradient(
+      135deg,
+      #061b15 0%,
+      #0b2e23 55%,
+      #071f18 100%
+    );
+}
+
+
+
+[data-theme="dark"]
+.campus-loader-grid {
+  opacity: 0.2;
+
+  background-image:
+    linear-gradient(
+      rgba(247, 243, 233, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(247, 243, 233, 0.045) 1px,
+      transparent 1px
+    );
+}
+
+
+[data-theme="dark"]
+.campus-orbit-outer {
+  border-color:
+    rgba(247, 243, 233, 0.12);
+}
+
+
+[data-theme="dark"]
+.campus-orbit-middle {
+  border-color:
+    rgba(145, 170, 148, 0.2);
+}
+
+
+[data-theme="dark"]
+.campus-orbit-inner {
+  border-color:
+    rgba(201, 169, 106, 0.15);
+}
+
+
+[data-theme="dark"]
+.finance-mini-card {
+  border-color:
+    rgba(247, 243, 233, 0.1);
+
+  background:
+    rgba(15, 55, 42, 0.78);
+
+  box-shadow:
+    0 8px 24px
+    rgba(0, 0, 0, 0.2);
+}
+
+
+[data-theme="dark"]
+.finance-mini-card > span {
+  color:
+    #f7f3e9;
+}
+
+
+[data-theme="dark"]
+.wallet-line {
+  border-color:
+    #f7f3e9;
+}
+
+
+[data-theme="dark"]
+.coin-face {
+  background:
+    radial-gradient(
+      circle at 29% 23%,
+      #56836c 0%,
+      #376a51 18%,
+      #174b39 42%,
+      #0b2e23 76%,
+      #061b15 100%
+    );
+
+  box-shadow:
+    inset 0 0 0 5px
+      rgba(201, 169, 106, 0.1),
+
+    inset -10px -11px 17px
+      rgba(0, 0, 0, 0.3),
+
+    inset 8px 8px 15px
+      rgba(255, 255, 255, 0.07);
+}
+
+
+[data-theme="dark"]
+.campus-loader-brand h1 {
+  color:
+    #f7f3e9;
+}
+
+
+[data-theme="dark"]
+.campus-loader-brand h1 span {
+  color:
+    #91aa94;
+}
+
+
+[data-theme="dark"]
+.campus-loader-tagline p {
+  color:
+    rgba(247, 243, 233, 0.58);
+}
+
+
+[data-theme="dark"]
+.campus-loader-progress {
+  background:
+    rgba(247, 243, 233, 0.08);
+}
+
+
+[data-theme="dark"]
+.campus-loader-progress-fill {
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #91aa94 25%,
+      #f7f3e9 55%,
+      #c9a96a 80%,
+      transparent
+    );
+}
+
+
+[data-theme="dark"]
+.campus-loader-status {
+  color:
+    rgba(247, 243, 233, 0.36);
+}
+
+
+[data-theme="dark"]
+.coin-ground-shadow {
+  background:
+    rgba(0, 0, 0, 0.28);
+}
+
+
+@keyframes campusScreenEnter {
+
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+
+
+@keyframes loaderContentEnter {
+
+  from {
+    opacity: 0;
+
+    transform:
+      translateY(10px)
+      scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+  }
+
+}
+
+
+@keyframes campusPremiumCoin {
+
+  0% {
+    transform:
+      rotateX(-7deg)
+      rotateY(-12deg)
+      translateY(0);
+  }
+
+  22% {
+    transform:
+      rotateX(-2deg)
+      rotateY(50deg)
+      translateY(-3px);
+  }
+
+  50% {
+    transform:
+      rotateX(7deg)
+      rotateY(180deg)
+      translateY(-7px);
+  }
+
+  78% {
+    transform:
+      rotateX(-2deg)
+      rotateY(310deg)
+      translateY(-3px);
+  }
+
+  100% {
+    transform:
+      rotateX(-7deg)
+      rotateY(348deg)
+      translateY(0);
+  }
+
+}
+
+
+
+@keyframes coinShadowPulse {
+
+  0%,
+  100% {
+    opacity: 0.55;
+
+    transform:
+      translateX(-50%)
+      scaleX(1);
+  }
+
+  50% {
+    opacity: 0.28;
+
+    transform:
+      translateX(-50%)
+      scaleX(0.72);
+  }
+
+}
+
+
+@keyframes orbitBreath {
+
+  0%,
+  100% {
+    transform:
+      translate(-50%, -50%)
+      rotate(-8deg)
+      scale(1);
+  }
+
+  50% {
+    transform:
+      translate(-50%, -50%)
+      rotate(-4deg)
+      scale(1.025);
+  }
+
+}
+
+
+@keyframes orbitBreathTwo {
+
+  0%,
+  100% {
+    transform:
+      translate(-50%, -50%)
+      rotate(27deg)
+      scale(1);
+  }
+
+  50% {
+    transform:
+      translate(-50%, -50%)
+      rotate(32deg)
+      scale(0.98);
+  }
+
+}
+
+
+@keyframes orbitLightPulse {
+
+  0%,
+  100% {
+    opacity: 0.4;
+
+    transform:
+      scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+
+    transform:
+      scale(1.3);
+  }
+
+}
+
+
+@keyframes financeFloatOne {
+
+  0%,
+  100% {
+    transform:
+      translateY(0)
+      rotate(3deg);
+  }
+
+  50% {
+    transform:
+      translateY(-7px)
+      rotate(-4deg);
+  }
+
+}
+
+
+@keyframes financeFloatTwo {
+
+  0%,
+  100% {
+    transform:
+      translateY(0)
+      rotate(-4deg);
+  }
+
+  50% {
+    transform:
+      translateY(-6px)
+      rotate(3deg);
+  }
+
+}
+
+
+@keyframes financeFloatThree {
+
+  0%,
+  100% {
+    transform:
+      translateY(0)
+      rotate(-3deg);
+  }
+
+  50% {
+    transform:
+      translateY(-6px)
+      rotate(4deg);
+  }
+
+}
+
+
+@keyframes chartBarOne {
+
+  0%,
+  100% {
+    height: 6px;
+  }
+
+  50% {
+    height: 11px;
+  }
+
+}
+
+
+@keyframes chartBarTwo {
+
+  0%,
+  100% {
+    height: 11px;
+  }
+
+  50% {
+    height: 16px;
+  }
+
+}
+
+
+@keyframes chartBarThree {
+
+  0%,
+  100% {
+    height: 16px;
+  }
+
+  50% {
+    height: 10px;
+  }
+
+}
+
+
+@keyframes campusProgress {
+
+  0% {
+    left: -55%;
+  }
+
+  100% {
+    left: 110%;
+  }
+
+}
+
+
+@keyframes statusPulse {
+
+  0%,
+  100% {
+    opacity: 0.35;
+
+    transform:
+      scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+
+    transform:
+      scale(1.25);
+  }
+
+}
+
+@keyframes campusGridMove {
+
+  from {
+    transform:
+      translate3d(0, 0, 0);
+  }
+
+  to {
+    transform:
+      translate3d(52px, 52px, 0);
+  }
+
+}
+
+
+
+@keyframes backgroundOrbOne {
+
+  from {
+    transform:
+      translate3d(0, 0, 0)
+      scale(1);
+  }
+
+  to {
+    transform:
+      translate3d(-24px, 18px, 0)
+      scale(1.05);
+  }
+
+}
+
+
+@keyframes backgroundOrbTwo {
+
+  from {
+    transform:
+      translate3d(0, 0, 0)
+      scale(1);
+  }
+
+  to {
+    transform:
+      translate3d(22px, -17px, 0)
+      scale(1.06);
+  }
+
+}
+
+
+
+@media (max-width: 600px) {
+
+  .campus-loader-content {
+    width:
+      calc(100% - 30px);
+  }
+
+
+  .campus-finance-scene {
+    width: 190px;
+    height: 160px;
+
+    margin-bottom: 17px;
+  }
+
+
+  .campus-orbit-outer {
+    width: 174px;
+    height: 94px;
+  }
+
+
+  .campus-orbit-middle {
+    width: 145px;
+    height: 116px;
+  }
+
+
+  .campus-orbit-inner {
+    width: 101px;
+    height: 101px;
+  }
+
+
+  .campus-loader-coin-scene {
+    width: 70px;
+    height: 70px;
+  }
+
+
+  .coin-edge {
+    height: 62px;
+  }
+
+
+  .coin-main-letter {
+    font-size: 26px;
+  }
+
+
+  .finance-money {
+    right: 13px;
+  }
+
+
+  .finance-chart {
+    right: 22px;
+  }
+
+
+  .finance-wallet {
+    left: 13px;
+  }
+
+
+  .finance-mini-card {
+    width: 29px;
+    height: 29px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 23px;
+
+    letter-spacing:
+      3.4px;
+  }
+
+
+  .campus-loader-tagline {
+    gap: 7px;
+  }
+
+
+  .campus-loader-tagline p {
+    font-size: 9.5px;
+  }
+
+
+  .tagline-line {
+    width: 13px;
+  }
+
+
+  .campus-loader-progress {
+    width: 190px;
+
+    margin-top: 21px;
+  }
+
+
+  .campus-loader-status {
+    font-size: 6.5px;
+
+    letter-spacing:
+      1.7px;
+  }
+
+}
+
+
+@media (max-width: 380px) {
+
+  .campus-finance-scene {
+    transform:
+      scale(0.92);
+
+    margin-bottom: 10px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 21px;
+
+    letter-spacing:
+      3px;
+  }
+
+
+  .campus-loader-tagline p {
+    font-size: 9px;
+  }
+
+
+  .campus-loader-progress {
+    width: 175px;
+  }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  .campus-loader-screen,
+  .campus-loader-content,
+  .campus-loader-grid,
+  .campus-bg-orb,
+  .campus-loader-coin-3d,
+  .coin-ground-shadow,
+  .campus-orbit,
+  .orbit-light,
+  .finance-orbit-item,
+  .chart-bar,
+  .campus-loader-progress-fill,
+  .status-dot {
+    animation: none !important;
+  }
+
+
+  .campus-loader-coin-3d {
+    transform:
+      rotateX(-5deg)
+      rotateY(-12deg);
+  }
+
+
+  .campus-loader-progress-fill {
+    left: 28%;
+  }
+
+}
+
+
+.campus-loader-screen,
+.campus-loader-screen *,
+.campus-loader-screen *::before,
+.campus-loader-screen *::after {
+  box-sizing: border-box;
+}
+
+
+.campus-loader-screen {
+  width: 100%;
+  height: 100%;
+
+  min-width: 100%;
+  min-height: 100%;
+
+  padding:
+    clamp(16px, 3vw, 40px);
+
+  overflow: hidden;
+}
+
+
+.campus-loader-content {
+  width: min(100%, 420px);
+
+  max-width: 100%;
+
+  margin: auto;
+
+  flex-shrink: 0;
+}
+
+
+
+.campus-finance-scene {
+  width:
+    clamp(
+      165px,
+      22vw,
+      210px
+    );
+
+  height:
+    clamp(
+      140px,
+      18vw,
+      175px
+    );
+
+  flex-shrink: 0;
+}
+
+
+@media (min-width: 1600px) {
+
+  .campus-loader-content {
+    width: 440px;
+  }
+
+
+  .campus-finance-scene {
+    width: 225px;
+    height: 185px;
+  }
+
+
+  .campus-orbit-outer {
+    width: 200px;
+    height: 108px;
+  }
+
+
+  .campus-orbit-middle {
+    width: 165px;
+    height: 132px;
+  }
+
+
+  .campus-orbit-inner {
+    width: 115px;
+    height: 115px;
+  }
+
+
+  .campus-loader-coin-scene {
+    width: 82px;
+    height: 82px;
+  }
+
+
+  .coin-edge {
+    height: 74px;
+  }
+
+
+  .coin-main-letter {
+    font-size: 31px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 29px;
+  }
+
+
+  .campus-loader-progress {
+    width: 230px;
+  }
+
+}
+
+
+@media
+(min-width: 1025px)
+and
+(max-width: 1599px) {
+
+  .campus-loader-content {
+    width: 400px;
+  }
+
+
+  .campus-finance-scene {
+    width: 205px;
+    height: 170px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 26px;
+  }
+
+}
+
+
+@media
+(min-width: 769px)
+and
+(max-width: 1024px) {
+
+  .campus-loader-screen {
+    padding: 28px;
+  }
+
+
+  .campus-loader-content {
+    width: 380px;
+  }
+
+
+  .campus-finance-scene {
+    width: 195px;
+    height: 165px;
+
+    margin-bottom: 17px;
+  }
+
+
+  .campus-orbit-outer {
+    width: 180px;
+    height: 98px;
+  }
+
+
+  .campus-orbit-middle {
+    width: 150px;
+    height: 120px;
+  }
+
+
+  .campus-orbit-inner {
+    width: 104px;
+    height: 104px;
+  }
+
+
+  .campus-loader-coin-scene {
+    width: 73px;
+    height: 73px;
+  }
+
+
+  .coin-edge {
+    height: 65px;
+  }
+
+
+  .finance-money {
+    top: 21px;
+    right: 14px;
+  }
+
+
+  .finance-chart {
+    right: 24px;
+    bottom: 18px;
+  }
+
+
+  .finance-wallet {
+    left: 14px;
+    bottom: 28px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 25px;
+
+    letter-spacing: 4px;
+  }
+
+
+  .campus-loader-progress {
+    width: 205px;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+
+  .campus-loader-screen {
+    padding:
+      24px 18px;
+  }
+
+
+  .campus-loader-content {
+    width: 100%;
+
+    max-width: 360px;
+  }
+
+
+  .campus-finance-scene {
+    width: 190px;
+    height: 160px;
+
+    margin-bottom: 16px;
+  }
+
+
+  .campus-orbit-outer {
+    width: 174px;
+    height: 94px;
+  }
+
+
+  .campus-orbit-middle {
+    width: 145px;
+    height: 116px;
+  }
+
+
+  .campus-orbit-inner {
+    width: 101px;
+    height: 101px;
+  }
+
+
+  .campus-loader-coin-scene {
+    width: 70px;
+    height: 70px;
+  }
+
+
+  .coin-edge {
+    top: 4px;
+
+    width: 8px;
+    height: 62px;
+  }
+
+
+  .coin-main-letter {
+    font-size: 26px;
+  }
+
+
+  .coin-inner-ring small {
+    font-size: 4.5px;
+
+    letter-spacing: 1px;
+  }
+
+
+
+  .finance-mini-card {
+    width: 29px;
+    height: 29px;
+
+    border-radius: 8px;
+  }
+
+
+  .finance-money {
+    top: 20px;
+    right: 13px;
+  }
+
+
+  .finance-chart {
+    right: 22px;
+    bottom: 18px;
+  }
+
+
+  .finance-wallet {
+    left: 13px;
+    bottom: 28px;
+  }
+
+
+
+  .campus-loader-brand h1 {
+    font-size: 23px;
+
+    letter-spacing: 3.4px;
+  }
+
+
+  .campus-loader-tagline {
+    width: 100%;
+
+    gap: 7px;
+
+    margin-top: 10px;
+  }
+
+
+  .campus-loader-tagline p {
+    max-width: 260px;
+
+    font-size: 9.5px;
+
+    white-space: normal;
+
+    line-height: 1.4;
+  }
+
+
+  .tagline-line {
+    width: 14px;
+
+    flex-shrink: 0;
+  }
+
+
+
+  .campus-loader-progress {
+    width: min(190px, 70%);
+
+    margin-top: 20px;
+  }
+
+
+  .campus-loader-status {
+    font-size: 6.5px;
+
+    letter-spacing: 1.7px;
+
+    white-space: nowrap;
+  }
+
+
+
+  .campus-bg-orb-one {
+    width: 300px;
+    height: 300px;
+
+    top: -180px;
+    right: -160px;
+  }
+
+
+  .campus-bg-orb-two {
+    width: 270px;
+    height: 270px;
+
+    bottom: -180px;
+    left: -150px;
+  }
+
+
+  .campus-loader-grid {
+    background-size:
+      42px 42px;
+  }
+
+}
+
+
+
+@media (max-width: 480px) {
+
+  .campus-loader-screen {
+    padding:
+      20px 14px;
+  }
+
+
+  .campus-loader-content {
+    max-width: 330px;
+  }
+
+
+  .campus-finance-scene {
+    width: 175px;
+    height: 148px;
+
+    margin-bottom: 12px;
+  }
+
+
+  .campus-orbit-outer {
+    width: 160px;
+    height: 87px;
+  }
+
+
+  .campus-orbit-middle {
+    width: 133px;
+    height: 106px;
+  }
+
+
+  .campus-orbit-inner {
+    width: 94px;
+    height: 94px;
+  }
+
+
+
+
+  .campus-loader-coin-scene {
+    width: 65px;
+    height: 65px;
+  }
+
+
+  .coin-edge {
+    width: 7px;
+    height: 57px;
+  }
+
+
+  .coin-inner-ring {
+    inset: 6px;
+  }
+
+
+  .coin-main-letter {
+    font-size: 24px;
+  }
+
+
+  .coin-inner-ring small {
+    margin-top: 4px;
+
+    font-size: 4px;
+
+    letter-spacing: 0.9px;
+  }
+
+
+  .finance-mini-card {
+    width: 27px;
+    height: 27px;
+
+    border-radius: 7px;
+  }
+
+
+  .finance-mini-card > span {
+    font-size: 12px;
+  }
+
+
+  .finance-money {
+    top: 19px;
+    right: 7px;
+  }
+
+
+  .finance-chart {
+    right: 17px;
+    bottom: 15px;
+  }
+
+
+  .finance-wallet {
+    left: 7px;
+    bottom: 24px;
+  }
+
+
+
+
+  .wallet-line {
+    width: 14px;
+    height: 10px;
+  }
+
+
+
+  .campus-loader-brand h1 {
+    font-size: 21px;
+
+    letter-spacing: 3px;
+  }
+
+
+
+  .campus-loader-tagline {
+    margin-top: 9px;
+
+    gap: 6px;
+  }
+
+
+  .campus-loader-tagline p {
+    max-width: 220px;
+
+    font-size: 9px;
+
+    line-height: 1.35;
+  }
+
+
+  .tagline-line {
+    width: 11px;
+  }
+
+
+  .campus-loader-progress {
+    width: 175px;
+
+    max-width: 65%;
+
+    margin-top: 18px;
+  }
+
+
+
+  .campus-loader-status {
+    gap: 5px;
+
+    margin-top: 11px;
+
+    font-size: 6px;
+
+    letter-spacing: 1.4px;
+  }
+
+
+  .status-dot {
+    width: 3px;
+    height: 3px;
+  }
+
+}
+
+
+@media (max-width: 360px) {
+
+  .campus-loader-screen {
+    padding:
+      16px 10px;
+  }
+
+
+  .campus-loader-content {
+    max-width: 290px;
+  }
+
+
+  .campus-finance-scene {
+    width: 160px;
+    height: 138px;
+
+    margin-bottom: 8px;
+  }
+
+
+  .campus-orbit-outer {
+    width: 148px;
+    height: 80px;
+  }
+
+
+  .campus-orbit-middle {
+    width: 123px;
+    height: 98px;
+  }
+
+
+  .campus-orbit-inner {
+    width: 87px;
+    height: 87px;
+  }
+
+
+  .campus-loader-coin-scene {
+    width: 60px;
+    height: 60px;
+  }
+
+
+  .coin-edge {
+    width: 6px;
+    height: 52px;
+  }
+
+
+  .coin-main-letter {
+    font-size: 22px;
+  }
+
+
+  .coin-inner-ring small {
+    font-size: 3.7px;
+  }
+
+
+  .finance-mini-card {
+    width: 25px;
+    height: 25px;
+  }
+
+
+  .finance-money {
+    right: 4px;
+  }
+
+
+  .finance-chart {
+    right: 13px;
+  }
+
+
+  .finance-wallet {
+    left: 4px;
+  }
+
+
+
+  .campus-loader-brand h1 {
+    font-size: 19px;
+
+    letter-spacing: 2.6px;
+  }
+
+
+  .campus-loader-tagline p {
+    max-width: 195px;
+
+    font-size: 8.5px;
+  }
+
+
+  .tagline-line {
+    width: 8px;
+  }
+
+
+
+  .campus-loader-progress {
+    width: 155px;
+
+    margin-top: 16px;
+  }
+
+
+  .campus-loader-status {
+    font-size: 5.5px;
+
+    letter-spacing: 1.15px;
+  }
+
+}
+
+
+@media (max-width: 320px) {
+
+  .campus-finance-scene {
+    transform:
+      scale(0.9);
+
+    margin-top: -7px;
+
+    margin-bottom: -1px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 18px;
+
+    letter-spacing: 2.2px;
+  }
+
+
+  .campus-loader-tagline p {
+    font-size: 8px;
+
+    max-width: 180px;
+  }
+
+
+  .campus-loader-status {
+    font-size: 5px;
+
+    letter-spacing: 1px;
+  }
+
+}
+
+
+@media (max-height: 700px) and (min-width: 601px) {
+
+  .campus-loader-screen {
+    padding:
+      15px 25px;
+  }
+
+
+  .campus-finance-scene {
+    transform:
+      scale(0.88);
+
+    margin-top: -10px;
+
+    margin-bottom: -2px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 23px;
+  }
+
+
+  .campus-loader-tagline {
+    margin-top: 8px;
+  }
+
+
+  .campus-loader-progress {
+    margin-top: 16px;
+  }
+
+
+  .campus-loader-status {
+    margin-top: 9px;
+  }
+
+}
+
+
+@media (max-height: 560px) {
+
+  .campus-loader-screen {
+    padding:
+      10px 16px;
+  }
+
+
+  .campus-finance-scene {
+    transform:
+      scale(0.76);
+
+    margin-top: -22px;
+
+    margin-bottom: -15px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 20px;
+  }
+
+
+  .campus-loader-tagline {
+    margin-top: 6px;
+  }
+
+
+  .campus-loader-tagline p {
+    font-size: 8.5px;
+  }
+
+
+  .campus-loader-progress {
+    margin-top: 12px;
+  }
+
+
+  .campus-loader-status {
+    margin-top: 7px;
+  }
+
+}
+
+
+@media
+(max-height: 500px)
+and
+(orientation: landscape) {
+
+  .campus-loader-screen {
+    padding:
+      8px 20px;
+  }
+
+
+  .campus-loader-content {
+    max-width: 320px;
+  }
+
+
+  .campus-finance-scene {
+    width: 165px;
+    height: 135px;
+
+    transform:
+      scale(0.72);
+
+    margin-top: -25px;
+
+    margin-bottom: -22px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 19px;
+
+    letter-spacing: 2.8px;
+  }
+
+
+  .campus-loader-tagline {
+    margin-top: 5px;
+  }
+
+
+  .campus-loader-tagline p {
+    font-size: 8px;
+  }
+
+
+  .tagline-line {
+    width: 10px;
+  }
+
+
+  .campus-loader-progress {
+    width: 160px;
+
+    margin-top: 10px;
+  }
+
+
+  .campus-loader-status {
+    margin-top: 6px;
+
+    font-size: 5.5px;
+
+    letter-spacing: 1.2px;
+  }
+
+
+  .campus-bg-orb-one {
+    width: 230px;
+    height: 230px;
+  }
+
+
+  .campus-bg-orb-two {
+    width: 210px;
+    height: 210px;
+  }
+
+}
+
+
+@media
+(max-height: 380px)
+and
+(orientation: landscape) {
+
+  .campus-finance-scene {
+    transform:
+      scale(0.62);
+
+    margin-top: -32px;
+
+    margin-bottom: -30px;
+  }
+
+
+  .campus-loader-brand h1 {
+    font-size: 17px;
+  }
+
+
+  .campus-loader-tagline p {
+    font-size: 7.5px;
+  }
+
+
+  .campus-loader-progress {
+    margin-top: 8px;
+  }
+
+
+  .campus-loader-status {
+    margin-top: 5px;
+  }
+
+}
+
+
+@media (hover: none) and (pointer: coarse) {
+
+  .finance-mini-card {
+    backdrop-filter:
+      blur(6px);
+
+    -webkit-backdrop-filter:
+      blur(6px);
+  }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  .campus-loader-screen *,
+  .campus-loader-screen *::before,
+  .campus-loader-screen *::after {
+    animation-duration:
+      0.01ms !important;
+
+    animation-iteration-count:
+      1 !important;
+  }
+
+
+  .campus-loader-coin-3d {
+    transform:
+      rotateX(-5deg)
+      rotateY(-12deg);
+  }
+
+}
+
+
+html[data-theme="light"] .campus-loader-screen,
+[data-theme="light"] .campus-loader-screen {
+  background:
+    radial-gradient(
+      circle at 50% 43%,
+      rgba(107, 143, 114, 0.13),
+      transparent 27%
+    ),
+    radial-gradient(
+      circle at 78% 18%,
+      rgba(201, 169, 106, 0.07),
+      transparent 24%
+    ),
+    #f7f3e9;
+}
+
+html[data-theme="light"] .campus-loader-brand h1,
+[data-theme="light"] .campus-loader-brand h1 {
+  color: #0b2e23;
+}
+
+html[data-theme="light"] .campus-loader-brand h1 span,
+[data-theme="light"] .campus-loader-brand h1 span {
+  color: #6b8f72;
+}
+
+html[data-theme="light"] .campus-loader-tagline p,
+[data-theme="light"] .campus-loader-tagline p {
+  color: #718078;
+}
+
+html[data-theme="light"] .campus-loader-status,
+[data-theme="light"] .campus-loader-status {
+  color: rgba(11, 46, 35, 0.44);
+}
+
+html[data-theme="light"] .finance-mini-card,
+[data-theme="light"] .finance-mini-card {
+  background: rgba(247, 243, 233, 0.82);
+  border-color: rgba(11, 46, 35, 0.1);
+}
+
+html[data-theme="light"] .finance-mini-card > span,
+[data-theme="light"] .finance-mini-card > span {
+  color: #0b2e23;
+}
+
+html[data-theme="light"] .wallet-line,
+[data-theme="light"] .wallet-line {
+  border-color: #0b2e23;
+}
+
+
+html[data-theme="dark"] .campus-loader-screen,
+[data-theme="dark"] .campus-loader-screen {
+  background:
+    radial-gradient(
+      circle at 50% 43%,
+      rgba(107, 143, 114, 0.12),
+      transparent 29%
+    ),
+    radial-gradient(
+      circle at 78% 18%,
+      rgba(201, 169, 106, 0.045),
+      transparent 23%
+    ),
+    linear-gradient(
+      135deg,
+      #061b15 0%,
+      #0b2e23 55%,
+      #071f18 100%
+    );
+}
+
+html[data-theme="dark"] .campus-loader-grid,
+[data-theme="dark"] .campus-loader-grid {
+  background-image:
+    linear-gradient(
+      rgba(247, 243, 233, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(247, 243, 233, 0.045) 1px,
+      transparent 1px
+    );
+}
+
+html[data-theme="dark"] .campus-loader-brand h1,
+[data-theme="dark"] .campus-loader-brand h1 {
+  color: #f7f3e9;
+}
+
+html[data-theme="dark"] .campus-loader-brand h1 span,
+[data-theme="dark"] .campus-loader-brand h1 span {
+  color: #91aa94;
+}
+
+html[data-theme="dark"] .campus-loader-tagline p,
+[data-theme="dark"] .campus-loader-tagline p {
+  color: rgba(247, 243, 233, 0.58);
+}
+
+html[data-theme="dark"] .campus-loader-status,
+[data-theme="dark"] .campus-loader-status {
+  color: rgba(247, 243, 233, 0.36);
+}
+
+html[data-theme="dark"] .finance-mini-card,
+[data-theme="dark"] .finance-mini-card {
+  background: rgba(15, 55, 42, 0.82);
+  border-color: rgba(247, 243, 233, 0.1);
+}
+
+html[data-theme="dark"] .finance-mini-card > span,
+[data-theme="dark"] .finance-mini-card > span {
+  color: #f7f3e9;
+}
+
+html[data-theme="dark"] .wallet-line,
+[data-theme="dark"] .wallet-line {
+  border-color: #f7f3e9;
+}
+
+html[data-theme="dark"] .campus-loader-progress,
+[data-theme="dark"] .campus-loader-progress {
+  background: rgba(247, 243, 233, 0.08);
+}
+
+html[data-theme="dark"] .campus-loader-progress-fill,
+[data-theme="dark"] .campus-loader-progress-fill {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #91aa94 25%,
+    #f7f3e9 55%,
+    #c9a96a 80%,
+    transparent
+  );
+} 
+
+
+
+.campus-loader-screen[data-loader-theme="light"] {
+  background:
+    radial-gradient(
+      circle at 50% 43%,
+      rgba(107, 143, 114, 0.13),
+      transparent 27%
+    ),
+    radial-gradient(
+      circle at 78% 18%,
+      rgba(201, 169, 106, 0.07),
+      transparent 24%
+    ),
+    radial-gradient(
+      circle at 17% 80%,
+      rgba(107, 143, 114, 0.06),
+      transparent 25%
+    ),
+    #f7f3e9;
+}
+
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-loader-grid {
+  opacity: 0.24;
+
+  background-image:
+    linear-gradient(
+      rgba(11, 46, 35, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(11, 46, 35, 0.045) 1px,
+      transparent 1px
+    );
+}
+
+
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-orbit-outer {
+  border-color: rgba(11, 46, 35, 0.13);
+}
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-orbit-middle {
+  border-color: rgba(107, 143, 114, 0.2);
+}
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-orbit-inner {
+  border-color: rgba(201, 169, 106, 0.15);
+}
+
+
+.campus-loader-screen[data-loader-theme="light"]
+.finance-mini-card {
+  border-color: rgba(11, 46, 35, 0.1);
+
+  background:
+    rgba(247, 243, 233, 0.82);
+
+  box-shadow:
+    0 8px 20px
+    rgba(11, 46, 35, 0.09);
+}
+
+.campus-loader-screen[data-loader-theme="light"]
+.finance-mini-card > span {
+  color: #0b2e23;
+}
+
+.campus-loader-screen[data-loader-theme="light"]
+.wallet-line {
+  border-color: #0b2e23;
+}
+
+
+.campus-loader-screen[data-loader-theme="light"]
+.coin-face {
+  background:
+    radial-gradient(
+      circle at 29% 23%,
+      #5b8a73 0%,
+      #35684f 17%,
+      #174b39 40%,
+      #0b2e23 74%,
+      #061c15 100%
+    );
+
+  box-shadow:
+    inset 0 0 0 5px
+      rgba(201, 169, 106, 0.11),
+
+    inset -10px -11px 17px
+      rgba(0, 0, 0, 0.26),
+
+    inset 8px 8px 15px
+      rgba(255, 255, 255, 0.1);
+}
+
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-loader-brand h1 {
+  color: #0b2e23;
+}
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-loader-brand h1 span {
+  color: #6b8f72;
+}
+
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-loader-tagline p {
+  color: #718078;
+}
+
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-loader-progress {
+  background:
+    rgba(11, 46, 35, 0.08);
+}
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-loader-progress-fill {
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #6b8f72 25%,
+      #0b2e23 55%,
+      #c9a96a 80%,
+      transparent
+    );
+}
+
+
+.campus-loader-screen[data-loader-theme="light"]
+.campus-loader-status {
+  color:
+    rgba(11, 46, 35, 0.44);
+}
+
+.campus-loader-screen[data-loader-theme="light"]
+.coin-ground-shadow {
+  background:
+    rgba(11, 46, 35, 0.14);
+}
+
+
+.campus-loader-screen[data-loader-theme="dark"] {
+  background:
+    radial-gradient(
+      circle at 50% 43%,
+      rgba(107, 143, 114, 0.12),
+      transparent 29%
+    ),
+    radial-gradient(
+      circle at 78% 18%,
+      rgba(201, 169, 106, 0.045),
+      transparent 23%
+    ),
+    linear-gradient(
+      135deg,
+      #061b15 0%,
+      #0b2e23 55%,
+      #071f18 100%
+    );
+}
+
+
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-loader-grid {
+  opacity: 0.2;
+
+  background-image:
+    linear-gradient(
+      rgba(247, 243, 233, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(247, 243, 233, 0.045) 1px,
+      transparent 1px
+    );
+}
+
+
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-orbit-outer {
+  border-color:
+    rgba(247, 243, 233, 0.12);
+}
+
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-orbit-middle {
+  border-color:
+    rgba(145, 170, 148, 0.2);
+}
+
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-orbit-inner {
+  border-color:
+    rgba(201, 169, 106, 0.15);
+}
+
+.campus-loader-screen[data-loader-theme="dark"]
+.finance-mini-card {
+  border-color:
+    rgba(247, 243, 233, 0.1);
+
+  background:
+    rgba(15, 55, 42, 0.78);
+
+  box-shadow:
+    0 8px 24px
+    rgba(0, 0, 0, 0.2);
+}
+
+.campus-loader-screen[data-loader-theme="dark"]
+.finance-mini-card > span {
+  color: #f7f3e9;
+}
+
+.campus-loader-screen[data-loader-theme="dark"]
+.wallet-line {
+  border-color: #f7f3e9;
+}
+
+
+.campus-loader-screen[data-loader-theme="dark"]
+.coin-face {
+  background:
+    radial-gradient(
+      circle at 29% 23%,
+      #56836c 0%,
+      #376a51 18%,
+      #174b39 42%,
+      #0b2e23 76%,
+      #061b15 100%
+    );
+
+  box-shadow:
+    inset 0 0 0 5px
+      rgba(201, 169, 106, 0.1),
+
+    inset -10px -11px 17px
+      rgba(0, 0, 0, 0.3),
+
+    inset 8px 8px 15px
+      rgba(255, 255, 255, 0.07);
+}
+
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-loader-brand h1 {
+  color: #f7f3e9;
+}
+
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-loader-brand h1 span {
+  color: #91aa94;
+}
+
+
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-loader-tagline p {
+  color:
+    rgba(247, 243, 233, 0.58);
+}
+
+
+
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-loader-progress {
+  background:
+    rgba(247, 243, 233, 0.08);
+}
+
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-loader-progress-fill {
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #91aa94 25%,
+      #f7f3e9 55%,
+      #c9a96a 80%,
+      transparent
+    );
+}
+.campus-loader-screen[data-loader-theme="dark"]
+.campus-loader-status {
+  color:
+    rgba(247, 243, 233, 0.36);
+}
+
+.campus-loader-screen[data-loader-theme="dark"]
+.coin-ground-shadow {
+  background:
+    rgba(0, 0, 0, 0.28);
+}
